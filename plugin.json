@@ -1,0 +1,4 @@
+{
+  "name": "Termux TouchCtl",
+  "description": "Управление этим телефоном через Termux: экран, приложения, кнопки, скриншоты и команды shell. Remote MCP-сервер touchctl, Streamable HTTP, OAuth."
+}
